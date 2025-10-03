@@ -1,5 +1,19 @@
-# Vue 3 + Vite
+# Kerja Yuk
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Kerja Yuk is an HR app to manage attendances and related tasks.  
+Built with Vue 3 + Vuetify.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Run Locally
+
+```bash
+# clone the repo
+git clone https://github.com/irfanramadhiya/kerja-yuk.git
+
+# go to project folder
+cd kerja-yuk
+
+# install dependencies
+npm install
+
+# start dev server
+npm run dev
